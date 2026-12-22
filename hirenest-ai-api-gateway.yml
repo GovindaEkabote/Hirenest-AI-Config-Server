@@ -12,3 +12,8 @@ eureka:
     prefer-ip-address: true                  # Prefer IP registration (recommended for containers)
     lease-renewal-interval-in-seconds: 10    # Heartbeat interval (default 30s)
     lease-expiration-duration-in-seconds: 30 # Lease expiration time (default 90s)
+
+security:
+  jwt:
+    secret: dkfmlkdsfmldsmfldmfldmsflmdsdfnbdjfhbdskjfbdkjsfbdsjkfbdjkbfkjsdfb
+    expiration: 900000
