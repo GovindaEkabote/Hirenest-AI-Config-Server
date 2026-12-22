@@ -1,0 +1,14 @@
+server:
+  port: 8087
+
+eureka:
+  client:
+    fetch-registry: true
+    register-with-eureka: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    registry-fetch-interval-seconds: 5      # Registry pull interval (default 30s)
+  instance:
+    prefer-ip-address: true                  # Prefer IP registration (recommended for containers)
+    lease-renewal-interval-in-seconds: 10    # Heartbeat interval (default 30s)
+    lease-expiration-duration-in-seconds: 30 # Lease expiration time (default 90s)
