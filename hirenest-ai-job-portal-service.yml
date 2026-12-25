@@ -18,7 +18,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/hirenest_job_portal_service
     username: postgres
-    password: ${DB_PASSWORD}
+    password: MyNewPassword123
     driver-class-name: org.postgresql.Driver
 
 eureka:
